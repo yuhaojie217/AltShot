@@ -1,0 +1,7 @@
+/target/
+*.exe
+*.lnk
+*.log
+*.zip
+*.parts/
+.env
