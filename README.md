@@ -1,20 +1,41 @@
-![AltShot · 截下画面，也留住动作。](docs/cover.png)
+![AltShot · 截下画面，也留住动作。](docs/guide-cover.png)
 
 # AltShot
 
 轻量的 Windows 截图和录屏工具。按下快捷键，框选屏幕上的一块区域，松开鼠标就能截图、开始录屏或提取文字。
 
-**[下载 Windows x64 预览版](https://github.com/yuhaojie217/AltShot/releases/download/qa9.1/AltShot-QA9.1-Windows-x64.zip)**　·　[30 秒宣传片（MP4）](https://github.com/yuhaojie217/AltShot/releases/download/qa9.1/AltShot-QA9.1-Demo.mp4)　·　[版本说明](https://github.com/yuhaojie217/AltShot/releases/tag/qa9.1)
+**[下载 Windows x64 预览版](https://github.com/yuhaojie217/AltShot/releases/download/qa9.1/AltShot-QA9.1-Windows-x64.zip)**　·　[2 分 03 秒中文讲解（MP4）](https://github.com/yuhaojie217/AltShot/releases/download/qa9.1/AltShot-QA9.1-Guide.mp4)　·　[版本说明](https://github.com/yuhaojie217/AltShot/releases/tag/qa9.1)
+
+## 连续框选，多张对照
+
+按 **Alt + 1**，再按住 **Shift**。依次框出几张图，每次只松开鼠标左键。选错时按 Backspace 撤销上一块，按 Esc 可以取消整批。松开 Shift 后，贴图自动排在屏幕右侧，最后一张也会复制到剪贴板。
+
+![按住 Shift 连选，撤销一次后松手排版](docs/multiple.gif)
+
+| 鼠标或按键 | 对当前图片的操作 |
+| --- | --- |
+| 拖动图片 / 滚轮 | 移动 / 围绕指针缩放 |
+| 拖动边角 | 等比例调节大小 |
+| Ctrl + 滚轮 | 调整不透明度 |
+| 拖动顶部圆点 | 自由旋转，按住 Shift 时以 15° 为一步 |
+| 双击顶部圆点 / 双击边角 | 清除旋转 / 恢复原始大小 |
+| Ctrl + 0 | 同时复原大小、角度和透明度 |
+| Ctrl + C / Ctrl + S | 重新复制 / 保存 |
+| 双击图片 | 关闭当前贴图 |
 
 ## 把一段动作贴在桌面上
 
 跟着教程练操作时，可以把最想反复看的几秒录下来。按 **Alt + 3** 框选，录完点「停止保存」，再点「贴到桌面」。视频会置顶、静音循环播放，关掉贴图也会保留原文件。
 
-![从区域录制到桌面循环播放的动画演示](docs/demo.gif)
+![从区域录制到桌面循环播放的动画演示](docs/recording.gif)
 
 拖动小窗移动位置，滚轮缩放，单击暂停或继续，右键关闭。错过通知，可以从托盘菜单贴上本次运行中最近一次成功保存的录屏。
 
-> 视频和动图使用原版启动动画、程序界面素材与逐帧绘制的场景演示操作。实际布局会随屏幕缩放和选区变化。
+录之前，可在托盘右键菜单里开关「录制系统声音」。它决定录屏文件里是否包含系统声音。桌面小窗始终静音，关闭小窗不会修改文件。
+
+**[下载完整中文讲解](https://github.com/yuhaojie217/AltShot/releases/download/qa9.1/AltShot-QA9.1-Guide.mp4)**　00:00 连续贴图 · 00:22 单张调整 · 00:44 局部录屏 · 01:08 视频贴图 · 01:25 长截图 · 01:35 识字与翻译 · 01:46 剪贴板与设置
+
+> 演示采用模拟的 Windows 11 桌面、程序界面素材和动画示例。为方便观看，部分操作已放大，首页动图已加速。
 
 ## 第一次使用
 
@@ -23,12 +44,12 @@
 | 默认按键 | 用途 |
 | --- | --- |
 | Alt + 1 | 区域截图，保存并复制 |
-| Alt + 2 | 长截图，滚动页面后按 Esc 完成 |
+| Alt + 2 | 长截图，空格切换自动滚动，Esc 完成 |
 | Alt + 3 | 区域录屏，再按一次或按 Esc 停止保存 |
 | Alt + 4 | 识别选区文字，复制到剪贴板 |
 | Alt + 5 | 截图翻译，可分别复制原文和译文 |
-| Alt + F | 把剪贴板图片贴到屏幕上 |
-| Alt + S | 快速保存剪贴板内容 |
+| Alt + F | 贴出剪贴板中的图片或文字 |
+| Alt + S | 快速保存剪贴板图片 |
 
 录制时可以暂停和继续。要丢弃整次录制，点「放弃」后在 4 秒内再次确认。等待保存完成后再开始下一次录制。
 
